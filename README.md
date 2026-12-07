@@ -173,3 +173,17 @@ The application has been completely revamped to feature a premium fitness club d
 | S9-R5 | no CORS errors in the browser console | https://github.com/Narcisss02/StayHealthy/blob/19b338d9d257af0ad7649d4f792da0f652dfb202/backend/src/app.js#L7 | open console |
 | S9-R6 | README Stage 9 section + AI log | https://github.com/Narcisss02/StayHealthy/blob/19b338d9d257af0ad7649d4f792da0f652dfb202/README.md , https://github.com/Narcisss02/StayHealthy/blob/19b338d9d257af0ad7649d4f792da0f652dfb202/ai-log/etapa-09.md | read |
 | S9-R7 | commit "Stage 9" pushed | https://github.com/Narcisss02/StayHealthy/commit/19b338d9d257af0ad7649d4f792da0f652dfb202 | commit history |
+
+### Verification checklist (Stage 10)
+
+| ID | Requirement | Where (permalink) | How to check |
+| :--- | :--- | :--- | :--- |
+| S10-R1 | three tables with primary and foreign keys | https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/database/schema.sql#L13-L43 | read |
+| S10-R2 | data survives server and container restart | https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/docker-compose.yml | restart, refresh |
+| S10-R3 | list shows the category name via JOIN | https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/backend/src/routes/antrenamente.js#L10-L15 | open the list |
+| S10-R4 | add, edit, toggle, delete from the UI | https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/frontend/src/pages/AntrenamentDetaliuPage.jsx | try each |
+| S10-R5 | no SQL built from client values | https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/backend/src/routes/antrenamente.js | search for `${` in queries |
+| S10-R6 | `.env` not on GitHub, app user is not root | https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/.gitignore , https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/backend/.env.example | repo file list |
+| S10-R7 | `compose up` starts the DB, `down -v` resets it | https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/docker-compose.yml | run both |
+| S10-R8 | README Stage 10 section + AI log | https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/README.md , https://github.com/Narcisss02/StayHealthy/blob/8f7dc61b95ad54eca716778efd866ffd4428ce4e/ai-log/etapa-10.md | read |
+| S10-R9 | commit "Stage 10" pushed | https://github.com/Narcisss02/StayHealthy/commit/8f7dc61b95ad54eca716778efd866ffd4428ce4e | commit history |
