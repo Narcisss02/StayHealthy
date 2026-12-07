@@ -32,11 +32,18 @@ The application has been completely revamped to feature a premium fitness club d
 * **Stage 8:** Discussed setting up `react-router-dom` with a shared `Layout` (`NavLink` and `Outlet`), creating the detail page (`/antrenamente/:id`) using `useParams`, adding the 404 page, and migrating component styles into dedicated `.module.css` files.
 * **Stage 9:** own backend
 json-server is gone. The API is an Express server in `backend/`, with REST routes, server-side validation and CORS. Data is still kept in memory and resets on restart.
+## Stage 10: MariaDB and full CRUD
+
+MariaDB runs in Docker. Data lives in three tables (`users`, `categorii`, `antrenamente`), with foreign keys, parameterized queries and a `LEFT JOIN` that brings the category name with every workout. Editing and deleting are available on the detail page.
 
 ## How to run
 ```bash
 cd backend && npm install && npm run dev   # terminal 1, port 3001
 cd frontend && npm install && npm run dev  # terminal 2, port 5173
+
+cp .env.example .env
+cp backend/.env.example backend/.env
+docker compose up -d
 ```
 
 ## Status
@@ -49,6 +56,8 @@ cd frontend && npm install && npm run dev  # terminal 2, port 5173
 - [x] Stage 7: form and validation
 - [x] Stage 8: routing and detail page
 - [x] Stage 9: own backend with Express
+- [x] Stage 10: MariaDB and full CRUD
+- [ ] Stage 11: authentication with JWT
 
 ## Stage 1 Checklist (To be filled after git push)
 | ID | Requirement | Where (permalink) | How to check |

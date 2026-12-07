@@ -1,7 +1,6 @@
 export const DIFICULTATI = ["usor", "mediu", "intens"];
 const TITLU_MAX = 100;
 
-// partial: true pentru PATCH (se verifică doar câmpurile trimise)
 export function valideazaAntrenament(body, { partial = false } = {}) {
   const erori = [];
   const date = {};
@@ -44,6 +43,16 @@ export function valideazaAntrenament(body, { partial = false } = {}) {
     }
   } else if (!partial) {
     date.progres = 0;
+  }
+
+  // null sau lipsă înseamnă fără categorie
+  if (!partial || body.categorie_id !== undefined) {
+    const c = body.categorie_id ?? null;
+    if (c !== null && (!Number.isInteger(c) || c <= 0)) {
+      erori.push("categorie_id trebuie să fie un id valid sau null");
+    } else {
+      date.categorie_id = c;
+    }
   }
 
   return { erori, date };

@@ -28,6 +28,9 @@ export default function AntrenamentCard({ antrenament, onToggle, onDelete }) {
           <span className={`badge badge-${antrenament.dificultate}`}>
             Dificultate: {ETICHETE_DIFICULTATE[antrenament.dificultate]}
           </span>
+          {antrenament.categorie_nume && (
+            <span className={styles.categorie}>{antrenament.categorie_nume}</span>
+          )}
         </div>
       </div>
       <button

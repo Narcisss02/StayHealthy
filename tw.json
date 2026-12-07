@@ -2,5 +2,6 @@
   "resource": "antrenamente",
   "title": "titlu",
   "done": "finalizat",
-  "sample": { "dificultate": "intens" }
+  "sample": { "dificultate": "intens", "categorie_id": 1 },
+  "categories": "categorii"
 }

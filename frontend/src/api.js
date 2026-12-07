@@ -41,3 +41,7 @@ export function deleteAntrenament(id) {
 export function fetchAntrenament(id) {
   return request(`/antrenamente/${id}`);
 }
+
+export function fetchCategorii() {
+  return request("/categorii");
+}
